@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>site_hamburguer</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tomorrow&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header class="navbar navbar-expand-lg sticky-top p-4" id="cabecalho">
+        <div class="container">
+            <h1 class="navbar-brand m-0">black hamburguer</h1>
+            <button class="navbar-toggler mb-1" data-bs-toggle="collapse" data-bs-target="#menu-navegacao">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="navbar-collapse collapse justify-content-end" id="menu-navegacao">
+                <ul class="nav nav-pills d-block d-md-flex">
+                    <li class="nav-item fw-bold">
+                        <a href="#Sobre-a-black-hamburguer" class="nav-link">
+                            <i class="bi bi-house-door-fill me-1"></i>
+                            Sobre a black hamburguer</a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#eventos" class="nav-link">
+                            <i class="bi bi-calendar-check-fill me-1"></i>
+                            Eventos</a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#cardapio" class="nav-link">
+                            <i class="bi bi-card-text me-1"></i>
+                            Nosso cardápio</a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#fale-conosco" class="nav-link">
+                            <i class="bi bi-chat-left-text-fill me-1"></i>
+                            Fale conosco</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div data-bs-spy="scroll" data-bs-target="cabecalho" data-bs-smooth-scroll="true">
+        <section id="Sobre-a-black-hamburguer">
+        <div class="carousel slide" data-bs-ride="carousel" id="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="3000">
+                    <img src="./img/loja_03.webp" alt="hamburguer">
+                </div>
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="./img/hamburguer_00.webp" alt="hamburgueria">
+                </div>
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="./img/suco_0000.jpeg" alt="sucos naturais">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+            <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carousel" class="active" data-bs-slide-to="0"></button>
+            <button type="button" data-bs-target="#carousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carousel" data-bs-slide-to="2"></button>
+            </div>
+        </div>
+        <div class="clan pt-2 pb-1">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-5">
+                        <img src="./img/loja_03.webp" class="d-block w-100 rounded" alt="foto da hamburgueria">
+                    </div>
+                    <div class="col-md-7">
+                        <h2 class="section-title">sobre a <span>hamburgueria</span></h2>
+                        <p>
+                            O black hamburguer nasceu em 2013, da paixão de Renato Veras Jr. por hamburguers, Tarantino e o sonho de montar um negócio em família. Quem é fã de Pulp Fiction percebe logo de cara, black hamburguer é a lanchonete citada no filme, e tudo é inspirado nele: da decoração ao cardápio. “Dizem que eles fazem um hamburguer delicioso”- Jules Winnfield. Em dois anos de vida, a casa já somou dois prêmios de melhor hamburguer de São Paulo, em eleição realizada pela Revista Veja – Escolha Popular. Mas o que o Renato, e seus três filhos, querem mesmo é fazer o melhor hamburguer do mundo para cada cliente. Quando se faz com amor é assim.
+                        </p>
+                        <h3 class="section-title">sobre o <span>espaço</span></h3>
+                        <p>o melhor espaço da colinaria do hamburguer, climatizando com muitas delicias e bebidas naturais  </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="eventos" class="pt-5 pb-5">
+        <div class="container">
+            <div class="row">
+                <h2 class="section-title text-center mb-5">para todas <span> as ocasiões</span></h2>
+            </div>
+            <div class="row mt-4">
+                <div class="col-md-4">
+                    <img src="./img/bolo.webp" alt="" class="d-block w-100  rounded  mb-2">
+                    <h3 class="text-colored fs-4">
+                        <i class="bi bi-cake-fill"></i>
+                        aniversários</h3>
+                    <p>fazemos festas de aniversário no espaço da hamburgueria e também esta incluido convites pesonalisados de acordo com  o cliente  </p>
+                </div>
+                <div class="col-md-4">
+                    <img src="./img/formatura.webp" alt="" class="d-block w-100  rounded  mb-2">
+                    <h3 class="text-colored fs-4">
+                        <i class="bi bi-mortarboard-fill"></i>
+                        recepção para formaturas</h3>
+                    <p>A lista de convidados é um determinante para definir o local da sua festa para comportar todos os convidados da maneira mais confortável</p>
+                </div>
+                <div class="col-md-4">
+                    <img src="./img/confratenização.webp" alt="" class="d-block w-100  rounded mb-2">
+                    <h3 class="text-colored fs-4">
+                        <i class="bi bi-people-fill"></i>
+                        confraternizações</h3>
+                    <p>O Espaço da black-hamburguer  é a escolha ideal para tornar o seu evento inesquecível. Contamos com uma infraestrutura completa, desde decoração e iluminação adequada, criando um ambiente …</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="cardapio" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section-title text-center mb-5"> 
+                        nosso <span class="text-colored">cardapio</span>
+                    </h2>
+                </div>
+                <div class="row">
+                    <aside class="col-md-2">
+                        <nav class="nav nav-pills flex-column nav-cardapio">
+                        <button type="button" data-bs-toggle="tab" data-bs-target="#bebidas-sem-alcool" class="fw-bold text-start nav-link text-colored active">bebidas sem alcoól</button>
+                        <button type="button" data-bs-toggle="tab" data-bs-target="#bebidas-alcoolicas" class="fw-bold text-start nav-link text-colored ">bebidas alcoólicas</button>
+                        <button type="button" data-bs-toggle="tab" data-bs-target="#lanches" class="fw-bold text-start nav-link text-colored ">lanches</button>
+                        <button type="button" data-bs-toggle="tab" data-bs-target="#sobremesas" class="fw-bold text-start nav-link text-colored ">sobremesas</button>
+                        </nav>
+                    </aside>
+                    <div class="col-md-10">
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="bebidas-sem-alcool">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/coca-cola_-00.jpg" alt="">
+                                        <h5 class="text-colored fw-bold">coca-cola</h5>
+                                        <p> coca-cola , coca-cola zero e coca-cola lata </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/fanta.webp" alt="">
+                                        <h5 class="text-colored fw-bold mt-2">fanta</h5>
+                                        <p> fanta laranja,uva,limão e também refrigerante fanta lata.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/sprite.webp" alt="">
+                                        <h5 class="text-colored fw-bold mt-2">sprite</h5>
+                                        <p>  sprite limão e também refrigerante sprite lata. </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/_antarctica-guarana.jpg" alt="">
+                                        <h5 class="text-colored fw-bold mt-2">antarctica-guarana</h5>
+                                        <p> refrigerante antarctica-guarana litro. 2L, 1.5L. </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/pepsi-cola.webp" alt="">
+                                        <h5 class="text-colored fw-bold mt-2">pepsi-cola</h5>
+                                        <p> refrigerante pepsi-cola lata em litro  2L, 1.5L.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/energético-monster.jpg" alt="">
+                                        <h5 class="text-colored fw-bold mt-2">energético monster</h5>
+                                        <p> energético monster black, red bull, Flying.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/suco_01.jpg" alt="">
+                                        <h5 class="text-colored fw-bold mt-2">sucos tropicais</h5>
+                                        <p> suco de laranja, abacaxi, kiwi, limão, morango.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/vitaminas.webp" alt="">
+                                        <h5 class="text-colored fw-bold mt-2">vitaminas</h5>
+                                        <p> vitaminas de moarando, manga , abacate, banana e mix.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="tab-pane" id="bebidas-alcoolicas">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/vinho_00 (1).webp" alt="vinho">
+                                        <h5 class="text-colored fw-bold">vinho</h5>
+                                        <p> vinho suave,tinto,seco.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/champanhe_01.webp" alt="champanhe">
+                                        <h5 class="text-colored fw-bold mt-2">champanhe</h5>
+                                        <p> champanhe rose,prata,broze.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/coquitel_04.webp" alt="coquitel">
+                                        <h5 class="text-colored fw-bold mt-2">coquitel</h5>
+                                        <p> montamos o seu coquitel.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/drinks_03.webp" alt="drink">
+                                        <h5 class="text-colored fw-bold mt-2">drink</h5>
+                                        <p>montamos o seu drink.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/heineken_02.webp" alt="heineken">
+                                        <h5 class="text-colored fw-bold mt-2">heineken</h5>
+                                        <p> heineken 2L, 1L, lata.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/ice-blue_05.webp" alt="ice">
+                                        <h5 class="text-colored fw-bold mt-2">ice</h5>
+                                        <p> ice blue,limão,rose</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/energético-alcool_06.webp" alt="energético-alcool">
+                                        <h5 class="text-colored fw-bold mt-2">batida de energético com whisky</h5>
+                                        <p> batida de energético com  whisky de 600 ml, 300 ml.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/vinho-branco_07.webp" alt="vinho-branco">
+                                        <h5 class="text-colored fw-bold mt-2">vinho branco</h5>
+                                        <p>nosso vinho branco é item exclusivo</p>
+                                    </div>
+                                </div>
+                            </div>
+                        <div class="tab-pane" id="lanches">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/lanche_00.webp" alt="x-Infarto">
+                                        <h5 class="text-colored fw-bold">x-Infarto</h5>
+                                        <p>bacon, queixo mussarela, calabresa, carne, banana da terra ,pão de  gergelim, azeitonas roxas , frango empanado ,milho verde ,salsicha inglesa ,maionese, ovo de emu , batata palha ,tudo em dobro.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/lanche_01.jpg" alt="x-funeral">
+                                        <h5 class="text-colored fw-bold mt-2">x-funeral</h5>
+                                        <p>bacon, queixo mussarela, calabresa, carne, banana da terra ,pão de  gergelim, azeitonas roxas , frango empanado ,milho verde ,salsicha inglesa ,maionese, ovo de emu , batata palha ,tudo em dobro.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/lanche_02.webp" alt="x-explode-bucho">
+                                        <h5 class="text-colored fw-bold mt-2">x-explode bucho</h5>
+                                        <p>bacon, queixo mussarela, calabresa, carne, banana da terra ,pão de  gergelim, azeitonas roxas , frango empanado ,milho verde ,salsicha inglesa ,maionese, ovo de emu , batata palha ,tudo em dobro.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/lanche_03.jpg" alt="x-entala cachorro">
+                                        <h5 class="text-colored fw-bold mt-2">x-entala cachorro</h5>
+                                        <p>bacon, queixo mussarela, calabresa, carne, banana da terra ,pão de  gergelim, azeitonas roxas , frango empanado ,milho verde ,salsicha inglesa ,maionese, ovo de emu , batata palha ,tudo em dobro.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/lanche_04.jpg" alt="x-morri">
+                                        <h5 class="text-colored fw-bold mt-2">x-morri comendo</h5>
+                                        <p>bacon, queixo mussarela, calabresa, carne, banana da terra ,pão de  gergelim, azeitonas roxas , frango empanado ,milho verde ,salsicha inglesa ,maionese, ovo de emu , batata palha ,tudo em dobro.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/lanche_05.jpeg" alt="x-apocalipse">
+                                        <h5 class="text-colored fw-bold mt-2">x-apocalipse</h5>
+                                        <p>bacon, queixo mussarela, calabresa, carne, banana da terra ,pão de  gergelim, azeitonas roxas , frango empanado ,milho verde ,salsicha inglesa ,maionese, ovo de emu , batata palha ,tudo em dobro.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/lanche_06.jpeg" alt="x-monster">
+                                        <h5 class="text-colored fw-bold mt-2">x-monster</h5>
+                                        <p>bacon, queixo mussarela, calabresa, carne, banana da terra ,pão de  gergelim, azeitonas roxas , frango empanado ,milho verde ,salsicha inglesa ,maionese, ovo de emu , batata palha ,tudo em dobro.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/lanche_07.webp" alt="x-pai">
+                                        <h5 class="text-colored fw-bold mt-2">x-pai do monster</h5>
+                                        <p>bacon, queixo mussarela, calabresa, carne, banana da terra ,pão de  gergelim, azeitonas roxas , frango empanado ,milho verde ,salsicha inglesa ,maionese, ovo de emu , batata palha ,tudo em dobro.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="tab-pane" id="sobremesas">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/sobremesa_00 (1).jpg" alt="mousse">
+                                        <h5 class="text-colored fw-bold">mousse</h5>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/sobremesa_01.webp" alt="pudim">
+                                        <h5 class="text-colored fw-bold mt-2">pudim</h5>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/sobremesa_02.webp" alt="sorvete">
+                                        <h5 class="text-colored fw-bold mt-2">sorvete</h5>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/sobremesa_03.webp" alt="pave">
+                                        <h5 class="text-colored fw-bold mt-2">pave</h5>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/sobremesa_04.webp" alt="torta">
+                                        <h5 class="text-colored fw-bold mt-2">torta</h5>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/sobremesa_05.webp" alt="doce-de-frutas">
+                                        <h5 class="text-colored fw-bold mt-2">doce de frutas</h5>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/sobremesa_06.webp" alt="">
+                                        <h5 class="text-colored fw-bold mt-2">creme de manga</h5>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100 rounded" src="./img/sobremesa_07.webp" alt="">
+                                        <h5 class="text-colored fw-bold mt-2">cheesecake</h5>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <section id="fale-conosco" class="pt-5 pb-5" >
+        <div class="container">
+            <div class="row">
+                <h2 class="section-title text-center"> fale <span class="text-colored">conosco</span></h2>
+            </div>
+            <div class="row">
+                <div class="col-md-7 mb-5">
+                    <form>
+                        <div class=" mb-3">
+                            <label for="nome" class="form-label fw-bold text-colored">seu nome</label>
+                            <input type="text" id="nome" class="form-control" required>
+                        </div>
+                        <div class=" mb-3">
+                            <label for="email" class="form-label fw-bold text-colored">seu email</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class=" mb-3">
+                            <label for="telefone" class="form-label fw-bold text-colored">seu telefone (opcional)</label>
+                            <input type="tel" id="telefone" class="form-control">
+                        </div>
+                        <div class=" mb-3">
+                            <label for="mensagem" class="form-label fw-bold text-colored">sua mensagem</label>
+                            <textarea class="form-control" id="mensagem" required></textarea>
+                        </div>
+                        <button type="submit" class="btn fw-bold">enviar</button>
+                    </form>
+                </div>
+                <div class="col-md-5">
+                    <div class="row">
+                        <h3 class="section-title fs-4 text-colored">
+                            <i class="bi bi-hand-thumbs-up-fill"></i>
+                            redes sociais
+                        </h3>
+                        <ul class="social-links">
+                            <li class="fs-5">
+                                <a href="#">
+                                    <i class="bi bi-facebook text-colored"></i>
+                                </a>
+                            </li>
+                            <li class="fs-5 ms-1 me-1">
+                                <a href="#">
+                                    <i class="bi bi-instagram text-colored"></i>
+                                </a>
+                            </li>
+                            <li class="fs-5">
+                                <a href="#">
+                                    <i class="bi bi-whatsapp text-colored"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="row mt-4">
+                        <h3 class="section-title fs-4 text-colored">
+                            <i class="bi bi-cursor-fill"></i>
+                            endereço
+                        </h3>
+                        <p>rua do tempo nº 121,bairro anpu . marc temp . CT</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

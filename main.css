@@ -1,0 +1,84 @@
+body {
+    font-family:Tomorrow,sans-serif;
+}
+
+.navbar {
+    background-color: black;
+}
+
+.nav .nav-link.active ,#fale-conosco button {
+    background-color:red;
+    color:white;
+}
+
+.nav .nav-link,
+.navbar-brand {
+    color:white;
+}
+
+.navbar-brand,.navbar-brand:hover {
+    font-family:Tomorrow,sans-serif ;
+    color:red;
+}
+
+.navbar-toggler {
+    background-color:red;
+}
+
+.carousel-item img {
+    width:100%;
+    height:400px;
+}
+
+.section-title span {
+    color:red;
+}
+
+#Sobre-a-black-hamburguer {
+    background-color:#242424;
+    color:white;
+}
+
+.text-colored {
+    color:red;
+}
+
+#eventos {
+    background-color: black;
+    color:white;
+}
+
+#cardapio {
+    background-color: black;
+    color:white;
+}
+
+.social-links li {
+    list-style:none;
+    display: inline;
+}
+
+.social-links a {
+    text-decoration:none;
+}
+
+#fale-conosco ,input {
+    background-color: #242424;
+    color:white;
+}
+
+.nav-cardapio, button {
+    font-size: small;
+    margin-right:16px;
+}
+
+@media (max-width:767px) {
+    #Sobre-a-black-hamburguer img{
+        height:200px;
+    }
+    .clan h2 {
+        margin-top:20px;
+    }
+
+}
+
